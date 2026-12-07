@@ -1,0 +1,6 @@
+{
+  "name": "MarketMate AI – FoodLink Edition",
+  "description": "AI marketing assistant for local food distributors supplying restaurants, hotels, dhabas, cafes, and caterers in Bidar, Karnataka.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
